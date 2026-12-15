@@ -1,4 +1,4 @@
-# Dokumentasi Proyek Sistem GUI — Machine Learning Tahap 1
+# Dokumentasi Proyek Sistem GUI
 
 Folder ini berisi dokumentasi kumpulan proyek aplikasi desktop berbasis Python dengan GUI.
 
@@ -18,7 +18,7 @@ Folder ini berisi dokumentasi kumpulan proyek aplikasi desktop berbasis Python d
 
 ## Dokumentasi Video
 
-[Dokumentasi Proyek Sistem GUI tentang Machine Learning — Tahap 1](https://youtu.be/O6XOQc4n0k4?si=lccKX6uceUYQfMGI)
+[Dokumentasi Proyek Sistem GUI EduCluster Siantar — Tahap 1](https://youtu.be/O6XOQc4n0k4?si=lccKX6uceUYQfMGI)
 
 ## Catatan Status
 
