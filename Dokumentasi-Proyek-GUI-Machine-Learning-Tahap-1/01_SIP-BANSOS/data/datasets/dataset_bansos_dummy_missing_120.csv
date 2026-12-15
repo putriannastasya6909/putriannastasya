@@ -1,0 +1,121 @@
+﻿Kode Warga,Nama Warga,Usia,Mata Pencaharian,Status Kawin,Penghasilan Bulanan,Desil Kesejahteraan,Keadaan Rumah,Beban Keluarga,Pendidikan Terakhir,Kepemilikan Aset,Difabel
+DMY-0001,Tika Maulana,64,Tidak bekerja,Cerai mati,400000,3,Sederhana,1,SD,Tidak ada,Tidak
+DMY-0002,Nia Pertiwi,24,Buruh harian,Belum menikah,1000000,5,Layak,5,SMA/SMK,Sangat sedikit,Tidak
+DMY-0003,Wahyu Santoso,26,Wiraswasta kecil,Cerai mati,2700000,4,Sederhana,5,SMA/SMK,Sedikit,Ringan
+DMY-0004,Gilang Hakim,49,Pekerja informal,Cerai mati,,2,Sederhana,3,SMA/SMK,Sedang,Berat
+DMY-0005,Citra Nasution,63,Karyawan tetap,Menikah,2350000,5,Layak,7,SMP,Sedang,Tidak
+DMY-0006,Nia Ramadhan,60,Buruh harian,Menikah,2100000,5,Sederhana,4,SMP,Tidak ada,Tidak
+DMY-0007,Joko Syahputra,75,Pekerja informal,Orang tua tunggal,2500000,3,Sederhana,0,Sarjana,Sedikit,Tidak
+DMY-0008,Gilang Maharani,50,Pekerja informal,Menikah,1300000,4,Layak,3,Diploma,Banyak,Tidak
+DMY-0009,Zahra Saputra,63,Tidak bekerja,Cerai mati,400000,1,,3,SMA/SMK,Sedikit,Tidak
+DMY-0010,Zahra Santoso,29,Pekerja informal,Orang tua tunggal,1350000,1,Tidak layak,6,SMP,Sedikit,Tidak
+DMY-0011,Ilham Maulana,63,Pekerja informal,Menikah,1000000,3,Permanen,7,Diploma,Sedikit,Tidak
+DMY-0012,Dinda Amalia,34,Buruh harian,Menikah,900000,3,Sederhana,3,SMA/SMK,Banyak,Tidak
+DMY-0013,Zahra Anggraini,43,Tidak bekerja,Orang tua tunggal,500000,1,Sederhana,4,SD,Tidak ada,Tidak
+DMY-0014,Kartika Anggraini,49,Wiraswasta kecil,Menikah,3100000,7,Layak,7,SD,Sedikit,Tidak
+DMY-0015,Gilang Permata,20,ASN,Belum menikah,7150000,10,Permanen,4,,Sedikit,Tidak
+DMY-0016,Dimas Setiawan,76,ASN,Menikah,3800000,7,Layak,5,SMA/SMK,Banyak,Tidak
+DMY-0017,Tika Syahputra,31,Wiraswasta kecil,Cerai hidup,2600000,6,Semi permanen,1,SMA/SMK,Tidak ada,Tidak
+DMY-0018,Nanda Ramadhan,73,Tidak bekerja,Menikah,200000,1,Semi permanen,3,Sarjana,Sedang,Tidak
+DMY-0019,Intan Anggraini,42,Buruh harian,Menikah,2150000,4,Layak,3,SD,Sangat sedikit,Tidak
+DMY-0020,Nanda Wijaya,81,Karyawan tetap,Cerai hidup,2550000,4,Sederhana,6,SMA/SMK,Sangat sedikit,Tidak
+DMY-0021,Dinda Syahputra,55,Buruh harian,Menikah,1650000,1,Semi permanen,1,SD,Sedikit,Sedang
+DMY-0022,Fitri Wijaya,21,,Belum menikah,850000,1,Sederhana,4,SMA/SMK,Banyak,Tidak
+DMY-0023,Fitri Nasution,67,Tidak bekerja,Menikah,400000,1,Sederhana,6,SMA/SMK,Sedikit,Tidak
+DMY-0024,Indah Maulana,82,Wiraswasta kecil,Orang tua tunggal,1600000,5,Layak,4,SMA/SMK,Sangat sedikit,Tidak
+DMY-0025,Rizky Pertiwi,73,Tidak bekerja,Menikah,700000,3,Tidak layak,3,Diploma,Sangat sedikit,Tidak
+DMY-0026,Gilang Siregar,23,Wiraswasta kecil,Belum menikah,2200000,3,Semi permanen,2,SMA/SMK,Sangat sedikit,Tidak
+DMY-0027,Bima Ramadhan,70,Pekerja informal,Menikah,1100000,1,Layak,1,SMA/SMK,Sedang,Sedang
+DMY-0028,Rendra Wijaya,69,ASN,Cerai hidup,3000000,5,Layak,5,SMP,Sedikit,Tidak
+DMY-0029,Kartika Saputra,49,ASN,Menikah,5450000,7,Sederhana,3,Sarjana,Sedikit,Tidak
+DMY-0030,Nanda Nasution,70,Karyawan tetap,Cerai hidup,4050000,8,Sederhana,0,SD,,Ringan
+DMY-0031,Wahyu Amalia,49,Wiraswasta kecil,Menikah,900000,2,Sederhana,1,SD,Banyak,Tidak
+DMY-0032,Tika Pratama,76,Wiraswasta kecil,Cerai mati,1450000,1,Tidak layak,5,SD,Tidak ada,Tidak
+DMY-0033,Dewi Wulandari,62,Buruh harian,Menikah,1700000,5,Permanen,7,SMP,Sedikit,Berat
+DMY-0034,Sari Fauzi,49,Wiraswasta kecil,Belum menikah,2050000,6,Layak,6,SMA/SMK,Sangat sedikit,Tidak
+DMY-0035,Maya Amalia,63,Wiraswasta kecil,Menikah,3300000,5,Sederhana,5,SD,Sangat sedikit,Tidak
+DMY-0036,Teguh Maharani,50,ASN,Belum menikah,3250000,7,Sederhana,0,SMA/SMK,Sangat sedikit,Tidak
+DMY-0037,Dinda Ramadhan,76,Karyawan tetap,Menikah,4250000,6,Sederhana,2,SMP,Sedang,Tidak
+DMY-0038,Gilang Lestari,65,Karyawan tetap,Menikah,3350000,,Sederhana,2,SD,Sedang,Tidak
+DMY-0039,Hana Utami,37,Karyawan tetap,Menikah,4650000,10,Permanen,4,SMA/SMK,Sedikit,Tidak
+DMY-0040,Sari Wulandari,53,Wiraswasta kecil,Menikah,1750000,3,Permanen,5,Sarjana,Sedikit,Tidak
+DMY-0041,Anisa Lestari,74,Pekerja informal,Orang tua tunggal,2450000,5,Sederhana,0,SMA/SMK,Tidak ada,Tidak
+DMY-0042,Tika Setiawan,68,Pekerja informal,Menikah,900000,1,Layak,7,SD,Sedikit,Tidak
+DMY-0043,Zahra Maharani,58,Tidak bekerja,Orang tua tunggal,400000,1,Semi permanen,6,SMP,Sedikit,Tidak
+DMY-0044,Wahyu Pertiwi,61,Buruh harian,Cerai mati,2200000,4,Sederhana,4,SMA/SMK,Banyak,Tidak
+DMY-0045,Fajar Maulana,58,ASN,Cerai mati,7400000,10,Layak,2,Diploma,Sedikit,Tidak
+DMY-0046,Fitri Anggraini,63,Buruh harian,Menikah,1600000,4,Sederhana,3,Diploma,Tidak ada,Tidak
+DMY-0047,Ilham Setiawan,57,Karyawan tetap,,5400000,7,Semi permanen,1,SMA/SMK,Sedang,Tidak
+DMY-0048,Nanda Siregar,68,Buruh harian,Orang tua tunggal,2000000,6,Sederhana,4,SMA/SMK,Sedang,Tidak
+DMY-0049,Fitri Hakim,37,Buruh harian,Menikah,1800000,4,Sederhana,0,Sarjana,Tidak ada,Tidak
+DMY-0050,Laras Anggraini,46,Buruh harian,Menikah,1750000,2,Layak,3,SMP,Sedikit,Tidak
+DMY-0051,Farhan Hidayat,24,Wiraswasta kecil,Belum menikah,2350000,7,Sederhana,4,SMA/SMK,Sedikit,Tidak
+DMY-0052,Fajar Siregar,40,Buruh harian,Belum menikah,2100000,4,Tidak layak,2,Diploma,Sedikit,Tidak
+DMY-0053,Ayu Maulana,55,Tidak bekerja,Cerai mati,550000,2,Semi permanen,3,Diploma,Sedikit,Tidak
+DMY-0054,Intan Kusuma,19,Tidak bekerja,Belum menikah,0,3,Semi permanen,0,SD,Sedang,Tidak
+DMY-0055,Bima Wijaya,77,Wiraswasta kecil,Menikah,1700000,3,Sederhana,4,Tidak sekolah,Sedikit,Tidak
+DMY-0056,Bima Permata,35,Wiraswasta kecil,Menikah,1100000,5,Sederhana,,SMA/SMK,Sangat sedikit,Tidak
+DMY-0057,Bagas Kusuma,30,Karyawan tetap,Menikah,3600000,5,Layak,0,Diploma,Sedikit,Tidak
+DMY-0058,Laras Amalia,81,Tidak bekerja,Menikah,550000,3,Semi permanen,4,SMA/SMK,Tidak ada,Tidak
+DMY-0059,Bagas Wijaya,64,Wiraswasta kecil,Menikah,2900000,7,Layak,7,SD,Banyak,Tidak
+DMY-0060,Nia Hakim,67,Pekerja informal,Menikah,1000000,4,Layak,4,SD,Sangat sedikit,Tidak
+DMY-0061,Kartika Ramadhan,34,Wiraswasta kecil,Orang tua tunggal,2150000,5,Tidak layak,6,SMA/SMK,Sedikit,Tidak
+DMY-0062,Yuni Hakim,30,Wiraswasta kecil,Cerai hidup,3300000,8,Layak,3,SMP,Sedang,Tidak
+DMY-0063,Eka Maulana,75,Karyawan tetap,Orang tua tunggal,4050000,6,Layak,3,Sarjana,Sangat sedikit,Tidak
+DMY-0064,Wahyu Wijaya,29,Tidak bekerja,Menikah,400000,2,Tidak layak,4,SMP,Tidak ada,Tidak
+DMY-0065,Teguh Maulana,64,Wiraswasta kecil,Menikah,1350000,2,Semi permanen,4,SMA/SMK,Sedang,Tidak
+DMY-0066,Intan Pertiwi,45,ASN,Menikah,6500000,9,Permanen,2,Tidak sekolah,Sedikit,Tidak
+DMY-0067,Teguh Lestari,68,Pekerja informal,Cerai hidup,1550000,1,Sederhana,4,Diploma,Tidak ada,Tidak
+DMY-0068,Anisa Ramadhan,,Pekerja informal,Cerai hidup,1100000,2,Layak,1,SMP,Sedikit,Tidak
+DMY-0069,Zahra Fauzi,58,Wiraswasta kecil,Orang tua tunggal,1650000,3,Semi permanen,3,SMP,Sangat sedikit,Ringan
+DMY-0070,Hana Maharani,28,ASN,Cerai hidup,6550000,8,Tidak layak,6,SMA/SMK,Sangat sedikit,Tidak
+DMY-0071,Nanda Saputra,36,Tidak bekerja,Orang tua tunggal,500000,1,Permanen,2,SMP,Sedang,Tidak
+DMY-0072,Aditya Setiawan,68,Wiraswasta kecil,Orang tua tunggal,3500000,9,Tidak layak,2,SD,Sangat sedikit,Tidak
+DMY-0073,Maya Wulandari,35,Pekerja informal,Cerai mati,2150000,6,Layak,6,SMP,Sedikit,Tidak
+DMY-0074,Kartika Maharani,40,Buruh harian,Menikah,2150000,4,Semi permanen,1,SMA/SMK,Tidak ada,Tidak
+DMY-0075,Ayu Fauzi,64,Buruh harian,Menikah,2100000,4,Semi permanen,1,Sarjana,Sedikit,Tidak
+DMY-0076,Rafi Siregar,41,Karyawan tetap,Menikah,3400000,5,Sederhana,1,SMP,Sangat sedikit,Tidak
+DMY-0077,Nia Lestari,22,Tidak bekerja,Belum menikah,550000,3,Semi permanen,4,SMP,Sedikit,Tidak
+DMY-0078,Aditya Firmansyah,79,Karyawan tetap,Cerai mati,4800000,8,Semi permanen,6,Sarjana,Sangat sedikit,Tidak
+DMY-0079,Nia Santoso,44,Karyawan tetap,Orang tua tunggal,4750000,9,Sederhana,2,SMA/SMK,Banyak,Tidak
+DMY-0080,Bagas Syahputra,44,Wiraswasta kecil,Menikah,3300000,5,Sederhana,3,SMA/SMK,Sedang,
+DMY-0081,Maya Siregar,49,Tidak bekerja,Menikah,350000,3,Sederhana,1,SMA/SMK,Sedang,Tidak
+DMY-0082,Hana Ramadhan,65,Buruh harian,Cerai mati,1700000,5,Layak,4,SMA/SMK,Sedikit,Sedang
+DMY-0083,Ayu Pertiwi,20,Wiraswasta kecil,Belum menikah,3050000,7,Sederhana,4,SMA/SMK,Sedang,Tidak
+DMY-0084,Farhan Kusuma,69,Tidak bekerja,Cerai mati,750000,1,Layak,3,SMA/SMK,Sedikit,Sedang
+DMY-0085,Vina Kusuma,48,Pekerja informal,Orang tua tunggal,2050000,7,Sederhana,7,SD,Sedang,Tidak
+DMY-0086,Anisa Maharani,51,Karyawan tetap,Belum menikah,5000000,8,Semi permanen,7,Diploma,Sedikit,Tidak
+DMY-0087,Putra Syahputra,32,Pekerja informal,Menikah,1100000,3,Semi permanen,1,SMA/SMK,Sangat sedikit,Tidak
+DMY-0088,Ayu Siregar,53,Pekerja informal,Menikah,2400000,3,Semi permanen,4,Sarjana,Banyak,Ringan
+DMY-0089,Yuni Utami,82,Wiraswasta kecil,Menikah,2900000,7,Semi permanen,1,SD,Sangat sedikit,Tidak
+DMY-0090,Joko Wulandari,49,Buruh harian,Menikah,2200000,4,Sederhana,2,SMP,Sedikit,Tidak
+DMY-0091,Vina Pratama,33,Wiraswasta kecil,Menikah,3250000,9,Tidak layak,1,SMA/SMK,Sedang,Tidak
+DMY-0092,Gilang Utami,78,Buruh harian,Cerai mati,,5,Semi permanen,5,SMA/SMK,Tidak ada,Tidak
+DMY-0093,Nia Firmansyah,24,Buruh harian,Menikah,1850000,3,Sederhana,6,SMP,Sedang,Tidak
+DMY-0094,Bayu Putri,27,Buruh harian,Belum menikah,900000,1,Tidak layak,2,Sarjana,Sedang,Tidak
+DMY-0095,Aditya Anggraini,23,Pekerja informal,Menikah,2050000,3,Layak,8,SMA/SMK,Sangat sedikit,Tidak
+DMY-0096,Maya Pertiwi,55,Wiraswasta kecil,Cerai mati,1700000,5,Sederhana,5,SD,Tidak ada,Tidak
+DMY-0097,Putra Saputra,64,Buruh harian,Cerai hidup,950000,3,Sederhana,3,SMA/SMK,Sedikit,Tidak
+DMY-0098,Yuni Anggraini,46,Karyawan tetap,Menikah,2500000,5,Sederhana,1,SMA/SMK,Sangat sedikit,Tidak
+DMY-0099,Rafi Hidayat,29,Pekerja informal,Menikah,2300000,3,Semi permanen,0,SMA/SMK,Tidak ada,Tidak
+DMY-0100,Eka Wulandari,26,Pekerja informal,Menikah,2650000,5,Tidak layak,3,SMA/SMK,Sedang,Sedang
+DMY-0101,Rani Syahputra,34,Pekerja informal,Menikah,900000,3,Semi permanen,4,SD,Sedikit,Tidak
+DMY-0102,Bagas Hakim,55,ASN,Menikah,4900000,7,Layak,0,SD,Tidak ada,Tidak
+DMY-0103,Gilang Hidayat,74,Karyawan tetap,Cerai hidup,2050000,3,Semi permanen,4,SMP,Sedang,Tidak
+DMY-0104,Dewi Permata,76,Tidak bekerja,Menikah,600000,1,Layak,3,SMA/SMK,Sangat sedikit,Tidak
+DMY-0105,Fitri Santoso,30,Buruh harian,Menikah,1800000,5,Permanen,5,SD,Tidak ada,Tidak
+DMY-0106,Bagas Pertiwi,56,Wiraswasta kecil,Belum menikah,2400000,6,Layak,1,Sarjana,Sangat sedikit,Tidak
+DMY-0107,Hana Hakim,50,Karyawan tetap,Belum menikah,3650000,6,Permanen,3,SMA/SMK,Sedikit,Tidak
+DMY-0108,Dian Maulana,56,ASN,Menikah,3100000,8,Permanen,4,Tidak sekolah,Sedikit,Tidak
+DMY-0109,Rendra Putri,50,Karyawan tetap,Menikah,4300000,7,Sederhana,3,,Tidak ada,Tidak
+DMY-0110,Yuni Lestari,28,Pekerja informal,Menikah,2400000,5,Layak,8,SMP,Tidak ada,Tidak
+DMY-0111,Rendra Utami,25,Buruh harian,Cerai mati,1400000,2,Tidak layak,2,SMP,Sedang,Sedang
+DMY-0112,Kartika Utami,49,Wiraswasta kecil,Cerai hidup,2900000,5,Layak,4,SMA/SMK,Tidak ada,Tidak
+DMY-0113,Farhan Santoso,47,Wiraswasta kecil,Cerai hidup,1700000,1,Sederhana,2,SMA/SMK,Banyak,Ringan
+DMY-0114,Fitri Hidayat,69,Karyawan tetap,Cerai hidup,4700000,7,Permanen,8,SMA/SMK,Sedang,Ringan
+DMY-0115,Kartika Firmansyah,59,Karyawan tetap,Menikah,2350000,7,Semi permanen,5,SMA/SMK,Banyak,Tidak
+DMY-0116,Rani Firmansyah,57,Wiraswasta kecil,Menikah,1600000,3,Layak,7,Diploma,Sedikit,Sedang
+DMY-0117,Rafi Pertiwi,75,Pekerja informal,Menikah,1750000,2,Sederhana,3,Sarjana,Sedikit,Tidak
+DMY-0118,Maya Nasution,82,Buruh harian,Cerai mati,2300000,6,Permanen,2,SMP,Sedikit,Tidak
+DMY-0119,Dian Amalia,49,Tidak bekerja,Menikah,750000,2,Sederhana,7,SMP,Sedang,Tidak
+DMY-0120,Yuni Setiawan,62,Tidak bekerja,Cerai mati,450000,3,Sederhana,4,SD,Sedikit,Tidak

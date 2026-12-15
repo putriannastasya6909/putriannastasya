@@ -1,40 +1,83 @@
-# Dokumentasi Proyek Sistem GUI — Machine Learning Tahap 1
+# Kumpulan Proyek Python OOP — Aplikasi Desktop GUI
 
-Dokumentasi ini merangkum kumpulan proyek aplikasi desktop berbasis Python dan GUI untuk tugas perkuliahan.
+Repository ini berisi kumpulan proyek tugas pemrograman Python berbasis Object-Oriented Programming (OOP) dengan antarmuka desktop (GUI).
 
-## Paket Proyek
+## Daftar proyek
 
-Arsip sumber proyek yang disiapkan pengguna bernama **Proyek PYTHON Putri Annas Tasya.zip**. Struktur arsip berisi:
-
-| Folder | Isi | Status |
-|---|---|---|
-| `01_SIP-BANSOS` | Source code GUI, metode SAW, preprocessing, eksplorasi, database, dataset dummy, pengujian, dan screenshot | Source code tersedia |
-| `02_KASIRKU` | Source code GUI, database, transaksi, struk, barcode, ekspor Excel, pengujian, dan screenshot | Source code tersedia |
-| `03_MEDICARE-CLINIC` | Dokumentasi rancangan dan catatan screenshot | Belum ada source code aplikasi |
+| No. | Proyek | Teknologi / konsep | Status |
+|---:|---|---|---|
+| 1 | [SIP-BANSOS](01_SIP-BANSOS/README.md) | Python, OOP, Tkinter/CustomTkinter, SQLite, SAW, Pandas, Matplotlib | Prototipe dapat dijalankan |
+| 2 | [KASIRKU](02_KASIRKU/README.md) | Python, OOP, Tkinter/ttk, SQLite, POS, barcode, Excel | Prototipe dapat dijalankan |
+| 3 | [MEDICARE CLINIC](03_MEDICARE-CLINIC/README.md) | Rancangan sistem administrasi klinik desktop | Tahap perencanaan; source code belum dibuat |
 
 ## 1. SIP-BANSOS
 
-Sistem Pendukung Keputusan calon penerima bantuan sosial menggunakan metode Simple Additive Weighting (SAW). Fitur yang didokumentasikan meliputi pengelolaan data alternatif, kriteria dan bobot, preprocessing, eksplorasi data, perhitungan SAW, serta hasil pemeringkatan.
+Sistem Pendukung Keputusan untuk membantu menyusun rekomendasi prioritas calon penerima bantuan sosial menggunakan metode Simple Additive Weighting (SAW). Fitur mencakup pengelolaan alternatif, pengaturan kriteria dan bobot, preprocessing, eksplorasi data, perhitungan SAW, serta hasil perangkingan.
 
-Arsip memuat dataset dummy, termasuk dataset dengan nilai kosong untuk pengujian preprocessing. Data tersebut bersifat fiktif dan hanya untuk demonstrasi.
+### Preview tampilan
+
+![Preview halaman Kriteria dan Bobot SIP-BANSOS](01_SIP-BANSOS/screenshots/preview_kriteria_bobot.png)
+
+> Gambar di atas adalah preview tampilan perbaikan halaman Kriteria & Bobot, bukan tangkapan layar baru dari komputer pengguna. Tambahkan screenshot aktual hasil menjalankan aplikasi ke folder `01_SIP-BANSOS/screenshots/`.
+
+Dataset dummy tambahan tersedia di `01_SIP-BANSOS/data/datasets/`:
+- `dataset_bansos_dummy_baru_120.csv` — 120 baris data simulasi tanpa nilai kosong.
+- `dataset_bansos_dummy_missing_120.csv` — 120 baris data simulasi dengan beberapa nilai kosong untuk uji preprocessing.
+
+**Menjalankan (Windows):** buka terminal pada folder `01_SIP-BANSOS`, lalu jalankan:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe main.py
+```
 
 ## 2. KASIRKU
 
-Aplikasi kasir desktop dengan pengelolaan produk dan transaksi.
-- **UMKM:** mendukung struk, barcode, grafik penjualan, login/logout, dan ekspor Excel.
-- **Supermarket/Swalayan:** berfokus pada transaksi dan struk yang menampilkan barang, subtotal, diskon, total, uang dibayar, serta kembalian; tanpa grafik penjualan.
+Aplikasi kasir desktop dengan dua profil: UMKM (grafik penjualan dan ekspor Excel) serta Supermarket/Swalayan (berfokus pada transaksi dan struk). Fitur mencakup login/logout, pengelolaan produk, barcode, keranjang, pembayaran, stok, dan riwayat transaksi.
+
+### Preview tampilan
+
+![Preview dashboard KASIRKU profil UMKM](02_KASIRKU/screenshots/preview_dashboard_umkm.png)
+
+> Gambar ini merupakan preview dashboard untuk dokumentasi tampilan. Tambahkan screenshot aktual hasil menjalankan aplikasi ke folder `02_KASIRKU/screenshots/`.
+
+**Menjalankan (Windows):** buka terminal pada folder `02_KASIRKU`, lalu jalankan:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe main.py
+```
+
+Akun demo: `admin` / `admin123`.
 
 ## 3. MEDICARE CLINIC
 
-Rancangan awal aplikasi desktop untuk pengelolaan klinik. Arsip saat ini baru berisi dokumentasi rancangan, belum mencakup source code GUI yang dapat dijalankan.
+Rancangan sistem informasi klinik desktop yang mencakup pendaftaran pasien, antrean, pemeriksaan, rekam medis, farmasi, pembayaran, dan laporan. Proyek ini masih berupa rancangan dan belum berisi aplikasi yang dapat dijalankan. Lihat [dokumen rancangan](03_MEDICARE-CLINIC/README.md).
 
-## Dokumentasi Video
+## Referensi video
 
-[Dokumentasi Proyek Sistem GUI tentang Machine Learning — Tahap 1](https://youtu.be/O6XOQc4n0k4?si=lccKX6uceUYQfMGI)
+Tautan video YouTube yang disertakan:
 
-## Catatan
+[https://youtu.be/O6XOQc4n0k4](https://youtu.be/O6XOQc4n0k4)
 
-- Dataset bansos dan data contoh bersifat dummy/fiktif.
-- SIP-BANSOS dan KASIRKU merupakan prototipe akademik.
-- Medicare Clinic masih pada tahap rancangan.
-- Nama dan struktur folder pada arsip dipertahankan agar mudah dikenali saat dimasukkan ke repository.
+> Tautan dicantumkan sesuai permintaan. Judul dan isi video belum diverifikasi dalam dokumentasi ini.
+
+## Struktur repository
+
+```text
+Kumpulan_Proyek_Python_OOP/
+├── README.md
+├── .gitignore
+├── 01_SIP-BANSOS/
+├── 02_KASIRKU/
+└── 03_MEDICARE-CLINIC/
+```
+
+## Catatan data dan keamanan
+
+- Seluruh dataset contoh pada SIP-BANSOS bersifat fiktif untuk pengujian akademik.
+- Jangan mengunggah data pribadi warga/pasien, kata sandi, token, file database operasional, atau informasi sensitif ke repository publik.
+- File database lokal (`.db`, `.sqlite`) dan virtual environment (`.venv`) diabaikan oleh `.gitignore`.
+- Preview gambar perlu dibedakan dari screenshot aktual aplikasi. Untuk laporan/demonstrasi, ambil screenshot langsung dari aplikasi yang berjalan.

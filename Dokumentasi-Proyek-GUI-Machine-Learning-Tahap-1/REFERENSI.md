@@ -1,7 +1,7 @@
-# Referensi Proyek
+# Referensi
 
-## Dokumentasi Proyek Sistem GUI tentang Machine Learning — Tahap 1
+Video YouTube yang diminta untuk dicantumkan pada repository:
 
-Video: https://youtu.be/O6XOQc4n0k4?si=lccKX6uceUYQfMGI
+https://youtu.be/O6XOQc4n0k4
 
-Tautan ini dicantumkan sebagai dokumentasi video proyek Sistem GUI tentang Machine Learning Tahap 1.
+Judul dan isi video belum diverifikasi; tautan dicantumkan apa adanya dari pengguna.

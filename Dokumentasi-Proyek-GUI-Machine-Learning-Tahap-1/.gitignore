@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local databases and generated runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Cashier generated outputs
+02_KASIRKU/receipts/*
+!02_KASIRKU/receipts/.gitkeep
+02_KASIRKU/exports/*
+!02_KASIRKU/exports/.gitkeep
+02_KASIRKU/data/*
+!02_KASIRKU/data/.gitkeep
+02_KASIRKU/assets/barcodes/*
+!02_KASIRKU/assets/barcodes/.gitkeep

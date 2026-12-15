@@ -1,0 +1,101 @@
+﻿Kode Warga,Nama Warga,Usia,Mata Pencaharian,Status Kawin,Penghasilan Bulanan,Desil Kesejahteraan,Keadaan Rumah,Beban Keluarga,Pendidikan Terakhir,Kepemilikan Aset,Difabel
+W001,Bayu Permata,27,Buruh harian,Belum menikah,1800000,2,Layak,6,SMA/SMK,Sedikit,Tidak
+W002,Rifqi Safitri,69,Wiraswasta kecil,Menikah,1500000,2,Tidak layak,1,SD,Tidak ada,Tidak
+W003,Novi Kartika,51,Wiraswasta kecil,Cerai mati,800000,1,Layak,7,SMP,Tidak ada,Tidak
+W004,Rifqi Hidayat,38,Buruh harian,Cerai hidup,1800000,4,Sederhana,5,SMP,Sedikit,Tidak
+W005,Putri Fauzi,55,Pekerja informal,Cerai hidup,1200000,3,Layak,3,SMP,Sedang,Tidak
+W006,Dedi Wulandari,53,Wiraswasta kecil,Menikah,2200000,3,Permanen,3,SMA/SMK,Sedang,Tidak
+W007,Erik Safitri,76,Buruh harian,Menikah,1500000,2,Layak,4,Sarjana,Banyak,Tidak
+W008,Tika Maulana,39,Pekerja informal,Menikah,1800000,3,Sederhana,3,SD,Tidak ada,Tidak
+W009,Aulia Rahma,71,Pekerja informal,Menikah,3500000,6,Layak,3,SMA/SMK,Sedikit,Tidak
+W010,Fitri Permata,73,Buruh harian,Menikah,2200000,4,Layak,5,SMP,Sedikit,Ya
+W011,Andi Maulana,50,Karyawan tetap,Menikah,2800000,5,Tidak layak,4,SMP,Sedikit,Tidak
+W012,Rizki Marlina,57,Pekerja informal,Menikah,1500000,2,Semi permanen,4,SMA/SMK,Banyak,Tidak
+W013,Tika Wijaya,29,Tidak bekerja,Menikah,1500000,2,Layak,6,SMA/SMK,Sedikit,Tidak
+W014,Ahmad Firmansyah,52,Buruh harian,Menikah,800000,1,Layak,6,SMP,Sedikit,Tidak
+W015,Putri Basri,44,Tidak bekerja,Cerai hidup,2800000,4,Layak,4,Sarjana,Banyak,Tidak
+W016,Hasan Maulana,63,Buruh harian,Menikah,650000,1,Sederhana,5,SD,Sedikit,Tidak
+W017,Ilham Setiawan,58,Buruh harian,Menikah,1500000,1,Semi permanen,6,Tidak sekolah,Sedikit,Tidak
+W018,Aulia Lestari,61,Buruh harian,Menikah,2800000,5,Sederhana,2,Diploma,Sedang,Tidak
+W019,Fitri Anggraini,44,Buruh harian,Menikah,2800000,5,Sederhana,3,SD,Sedikit,Tidak
+W020,Budi Maulana,49,Tidak bekerja,Menikah,1200000,3,Layak,5,SMA/SMK,Sedang,Tidak
+W021,Novi Firmansyah,61,Buruh harian,Menikah,2200000,4,Permanen,3,SD,Sedikit,Tidak
+W022,Rina Handayani,27,Pekerja informal,Menikah,1800000,3,Sederhana,4,SMA/SMK,Tidak ada,Tidak
+W023,Citra Basri,30,Tidak bekerja,Orang tua tunggal,950000,1,Sederhana,1,SMP,Sedikit,Tidak
+W024,Aulia Kartika,30,Buruh harian,Orang tua tunggal,1200000,2,Sederhana,0,SD,Tidak ada,Tidak
+W025,Agus Puspita,56,ASN,Menikah,950000,1,Sederhana,4,SMA/SMK,Banyak,Tidak
+W026,Lina Rahma,49,Pekerja informal,Menikah,650000,1,Layak,4,Diploma,Sangat sedikit,Ya
+W027,Hasan Hidayat,67,Wiraswasta kecil,Menikah,950000,1,Semi permanen,6,SMA/SMK,Tidak ada,Tidak
+W028,Lina Puspita,77,Tidak bekerja,Belum menikah,800000,1,Layak,2,SMA/SMK,Tidak ada,Tidak
+W029,Dedi Lestari,61,ASN,Menikah,1200000,2,Sederhana,3,SD,Sedikit,Tidak
+W030,Putri Handayani,54,Tidak bekerja,Menikah,1500000,3,Sederhana,2,SD,Tidak ada,Tidak
+W031,Rudi Basri,36,Karyawan tetap,Cerai hidup,1500000,1,Layak,4,SMA/SMK,Banyak,Tidak
+W032,Dedi Permata,60,Pekerja informal,Menikah,450000,1,Sederhana,2,Tidak sekolah,Sangat sedikit,Tidak
+W033,Ilham Kartika,77,Karyawan tetap,Menikah,950000,1,Sederhana,2,Diploma,Sangat sedikit,Tidak
+W034,Bayu Fauzi,71,Pekerja informal,Menikah,1500000,2,Semi permanen,3,SMP,Tidak ada,Tidak
+W035,Andi Kartika,64,Buruh harian,Orang tua tunggal,800000,1,Sederhana,4,SD,Sedang,Ya
+W036,Maya Fauzi,33,Karyawan tetap,Menikah,950000,1,Permanen,3,Sarjana,Sedikit,Tidak
+W037,Dewi Kartika,26,Tidak bekerja,Menikah,950000,1,Sederhana,4,SMA/SMK,Sangat sedikit,Ya
+W038,Hendra Kartika,38,Buruh harian,Belum menikah,800000,1,Layak,4,Sarjana,Sangat sedikit,Tidak
+W039,Andi Marlina,30,Wiraswasta kecil,Orang tua tunggal,950000,1,Semi permanen,5,SMP,Sedang,Tidak
+W040,Budi Pratama,24,Buruh harian,Cerai mati,650000,2,Semi permanen,1,SMP,Tidak ada,Tidak
+W041,Yusuf Marlina,36,Pekerja informal,Menikah,950000,1,Semi permanen,3,SMA/SMK,Sedikit,Tidak
+W042,Hasan Permata,25,Tidak bekerja,Belum menikah,2200000,4,Semi permanen,4,SD,Sedikit,Tidak
+W043,Wulan Hidayat,62,Karyawan tetap,Menikah,800000,1,Semi permanen,4,SMP,Sedang,Tidak
+W044,Rudi Kurniawan,44,Buruh harian,Menikah,1500000,2,Sederhana,3,SD,Sangat sedikit,Tidak
+W045,Novi Wijaya,54,Pekerja informal,Cerai mati,4500000,9,Layak,2,SMA/SMK,Sedikit,Tidak
+W046,Agus Handayani,41,Wiraswasta kecil,Menikah,1800000,3,Permanen,5,Sarjana,Sedikit,Tidak
+W047,Fitri Setiawan,42,Wiraswasta kecil,Orang tua tunggal,1200000,2,Tidak layak,4,SD,Sangat sedikit,Tidak
+W048,Hendra Firmansyah,71,Pekerja informal,Menikah,950000,1,Layak,4,SMA/SMK,Banyak,Tidak
+W049,Nur Maulana,70,Pekerja informal,Menikah,1500000,1,Sederhana,2,SMA/SMK,Banyak,Tidak
+W050,Fitri Rahma,33,Pekerja informal,Cerai mati,950000,2,Sederhana,3,SMA/SMK,Tidak ada,Tidak
+W051,Rifqi Basri,31,Pekerja informal,Menikah,800000,1,Layak,3,SMP,Sedikit,Tidak
+W052,Bayu Permata,73,Buruh harian,Menikah,650000,1,Layak,2,SMA/SMK,Sangat sedikit,Tidak
+W053,Putri Puspita,45,Buruh harian,Menikah,2200000,3,Layak,4,SMP,Sedikit,Tidak
+W054,Maya Setiawan,25,Karyawan tetap,Belum menikah,1500000,2,Sederhana,3,SD,Banyak,Tidak
+W055,Fitri Fauzi,36,ASN,Belum menikah,1500000,2,Sederhana,6,Sarjana,Tidak ada,Tidak
+W056,Lina Ramadhan,74,Pekerja informal,Menikah,2200000,4,Layak,4,SD,Sedikit,Tidak
+W057,Aulia Hidayat,45,Pekerja informal,Menikah,800000,2,Sederhana,7,SMA/SMK,Tidak ada,Tidak
+W058,Ilham Lestari,23,Wiraswasta kecil,Menikah,950000,1,Permanen,2,SD,Sedikit,Tidak
+W059,Lina Kartika,31,Wiraswasta kecil,Menikah,1800000,3,Sederhana,3,SMA/SMK,Tidak ada,Tidak
+W060,Intan Wijaya,25,Pekerja informal,Menikah,650000,1,Semi permanen,3,SMP,Tidak ada,Tidak
+W061,Bayu Lestari,64,Wiraswasta kecil,Menikah,1800000,3,Sederhana,5,SD,Sedikit,Tidak
+W062,Agus Anggraini,35,Buruh harian,Belum menikah,800000,1,Sederhana,5,SMA/SMK,Sedikit,Tidak
+W063,Fajar Safitri,60,Wiraswasta kecil,Belum menikah,1500000,2,Tidak layak,6,SMA/SMK,Tidak ada,Tidak
+W064,Rizki Ramadhan,59,Wiraswasta kecil,Cerai hidup,800000,1,Semi permanen,6,Sarjana,Tidak ada,Ya
+W065,Wulan Kurniawan,70,Buruh harian,Menikah,1200000,2,Sederhana,5,Diploma,Sedikit,Tidak
+W066,Budi Maulana,55,Buruh harian,Menikah,950000,2,Tidak layak,4,SMA/SMK,Sedang,Ya
+W067,Ahmad Maulana,49,Buruh harian,Menikah,1500000,3,Permanen,5,SD,Tidak ada,Tidak
+W068,Erik Santoso,56,Tidak bekerja,Menikah,2200000,4,Sederhana,4,SD,Sangat sedikit,Tidak
+W069,Dedi Anggraini,30,Pekerja informal,Menikah,4500000,7,Layak,3,SMA/SMK,Sedang,Tidak
+W070,Tika Lestari,81,Pekerja informal,Menikah,2800000,5,Sederhana,3,Diploma,Sedikit,Tidak
+W071,Ilham Kurniawan,48,Buruh harian,Cerai hidup,1200000,2,Sederhana,0,Sarjana,Sangat sedikit,Tidak
+W072,Ahmad Amelia,38,Buruh harian,Menikah,950000,1,Layak,4,SMP,Sedang,Tidak
+W073,Andi Aisyah,56,Buruh harian,Cerai mati,450000,1,Sederhana,5,SMA/SMK,Sedang,Tidak
+W074,Bayu Ramadhan,32,Tidak bekerja,Menikah,800000,1,Permanen,1,SD,Banyak,Tidak
+W075,Rizki Rahma,71,Wiraswasta kecil,Cerai hidup,1200000,1,Sederhana,5,Sarjana,Sedikit,Ya
+W076,Tika Ramadhan,81,Karyawan tetap,Menikah,800000,1,Tidak layak,1,SMA/SMK,Sangat sedikit,Tidak
+W077,Novi Marlina,22,Pekerja informal,Menikah,2800000,6,Semi permanen,4,SMA/SMK,Sangat sedikit,Tidak
+W078,Maya Kartika,34,Pekerja informal,Menikah,800000,1,Sederhana,4,SMP,Sedikit,Tidak
+W079,Yusuf Fauzi,32,Pekerja informal,Menikah,950000,1,Sederhana,0,Tidak sekolah,Sedang,Ya
+W080,Erik Santoso,69,Buruh harian,Menikah,2800000,5,Layak,3,SMP,Tidak ada,Tidak
+W081,Nur Amelia,81,Wiraswasta kecil,Menikah,1800000,3,Sederhana,3,SMA/SMK,Sedikit,Tidak
+W082,Hasan Permata,44,Karyawan tetap,Belum menikah,1500000,3,Layak,4,SMP,Sedikit,Ya
+W083,Budi Kurniawan,31,Wiraswasta kecil,Menikah,800000,1,Layak,2,Sarjana,Banyak,Tidak
+W084,Ilham Hidayat,20,Pekerja informal,Menikah,1200000,2,Tidak layak,4,Sarjana,Sangat sedikit,Tidak
+W085,Dewi Hartono,27,Tidak bekerja,Menikah,1200000,1,Layak,6,SMP,Sedikit,Ya
+W086,Dewi Wijaya,48,Wiraswasta kecil,Menikah,950000,1,Layak,1,SMA/SMK,Sangat sedikit,Ya
+W087,Erik Firmansyah,82,Wiraswasta kecil,Menikah,2800000,5,Semi permanen,1,SMP,Sedikit,Tidak
+W088,Siti Permata,59,Pekerja informal,Menikah,1500000,2,Layak,3,Diploma,Sangat sedikit,Tidak
+W089,Nadia Rahma,59,Karyawan tetap,Menikah,2200000,5,Semi permanen,7,SMA/SMK,Sedikit,Tidak
+W090,Ahmad Anggraini,71,Pekerja informal,Menikah,950000,1,Semi permanen,4,Diploma,Sedang,Ya
+W091,Rifqi Marlina,71,Wiraswasta kecil,Belum menikah,1200000,2,Layak,3,Tidak sekolah,Sedikit,Tidak
+W092,Tika Pratama,74,Karyawan tetap,Menikah,1500000,2,Layak,5,Tidak sekolah,Sangat sedikit,Tidak
+W093,Tika Marlina,50,ASN,Cerai mati,1500000,2,Tidak layak,1,SD,Sangat sedikit,Tidak
+W094,Dedi Maulana,60,Pekerja informal,Menikah,650000,1,Sederhana,6,SD,Tidak ada,Tidak
+W095,Lina Aisyah,60,Buruh harian,Menikah,2200000,4,Layak,4,SMP,Sedikit,Tidak
+W096,Fitri Santoso,29,Pekerja informal,Belum menikah,2800000,6,Layak,3,Sarjana,Tidak ada,Tidak
+W097,Ahmad Aisyah,48,Pekerja informal,Menikah,950000,1,Permanen,3,SMP,Tidak ada,Tidak
+W098,Fajar Aisyah,47,Tidak bekerja,Belum menikah,450000,1,Sederhana,5,SD,Sedang,Tidak
+W099,Dewi Aisyah,43,Karyawan tetap,Orang tua tunggal,2800000,4,Sederhana,4,SMP,Sedang,Tidak
+W100,Intan Hartono,67,Karyawan tetap,Menikah,1500000,2,Tidak layak,4,SMP,Sangat sedikit,Tidak
