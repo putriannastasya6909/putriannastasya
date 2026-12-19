@@ -1,0 +1,15 @@
+import hashlib
+import hmac
+import os
+
+
+def hash_password(password: str, salt: bytes | None = None) -> tuple[str, str]:
+    salt = salt or os.urandom(16)
+    digest = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, 180_000)
+    return salt.hex(), digest.hex()
+
+
+def verify_password(password: str, salt_hex: str, digest_hex: str) -> bool:
+    salt = bytes.fromhex(salt_hex)
+    candidate = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, 180_000).hex()
+    return hmac.compare_digest(candidate, digest_hex)
